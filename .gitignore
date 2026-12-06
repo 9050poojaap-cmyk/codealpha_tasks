@@ -1,0 +1,28 @@
+
+# Compiled executable files
+*.exe
+*.out
+*.app
+
+# Object and compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Program-generated data files
+*.dat
+*.tmp
+
+# Debug and diagnostic files
+*.log
+*.stackdump
+
+# Visual Studio Code workspace settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
